@@ -1,0 +1,2 @@
+recommendation_date,strategy_name,stock_symbol,sector,industry,sector_rsi_14,rsi_9,rsi_14,previous_rsi_14,volume_ratio,ema_50,entry_close_price,nifty_50_price,sector_price
+2026-12-01,strategy_1,PFOCUS,MEDIA,Media Entertainment & Publication,,37.94,38.01,30.03,1.26,275.25,239.47,25893.25,1678.45
