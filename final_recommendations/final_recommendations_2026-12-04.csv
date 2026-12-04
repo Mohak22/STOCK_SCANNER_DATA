@@ -1,0 +1,7 @@
+recommendation_date,strategy_name,stock_symbol,sector,industry,sector_rsi_14,rsi_9,rsi_14,previous_rsi_14,volume_ratio,ema_50,entry_close_price,nifty_50_price,sector_price
+2026-12-04,strategy_1,APLAPOLLO,COMMODITIES,Capital Goods,39.85,28.59,28.82,27.6,0.51,1993.24,1587.7,25698.9,93.36
+2026-12-04,strategy_1,ENIL,WAVES,"Media, Entertainment & Publication",39.48,32.39,32.25,31.66,0.07,85.48,76.61,25698.9,90.56
+2026-12-04,strategy_1,DGCONTENT,WAVES,"Media, Entertainment & Publication",39.48,31.7,33.61,31.91,0.29,22.26,19.89,25698.9,90.56
+2026-12-04,strategy_1,SHEMAROO,WAVES,"Media, Entertainment & Publication",39.48,37.1,34.61,26.77,0.86,99.04,85.3,25698.9,90.56
+2026-12-04,strategy_1,TATASTEEL,COMMODITIES,Metals & Mining,39.85,33.5,35.65,34.06,0.65,175.11,161.9,25698.9,93.36
+2026-12-04,strategy_1,NDTV,WAVES,"Media, Entertainment & Publication",39.48,34.78,37.57,36.57,0.63,65.15,61.46,25698.9,90.56
