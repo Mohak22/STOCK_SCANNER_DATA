@@ -1,0 +1,5 @@
+recommendation_date,strategy_name,stock_symbol,sector,industry,sector_rsi_14,rsi_9,rsi_14,previous_rsi_14,volume_ratio,ema_50,entry_close_price,nifty_50_price,sector_price
+2026-12-08,strategy_1,TVVISION,WAVES,"Media, Entertainment & Publication",37.31,30.61,31.64,26.97,0.3,2.43,1.84,25935.35,90.92
+2026-12-08,strategy_1,DGCONTENT,WAVES,"Media, Entertainment & Publication",37.31,30.34,33.42,33.13,1.89,22.04,19.73,25935.35,90.92
+2026-12-08,strategy_1,NEXTMEDIA,WAVES,"Media, Entertainment & Publication",37.31,39.03,38.07,36.46,0.46,3.16,2.8,25935.35,90.92
+2026-12-08,strategy_1,MUKTAARTS,WAVES,"Media, Entertainment & Publication",37.31,32.68,38.62,38.11,6.73,51.78,47.41,25935.35,90.92
