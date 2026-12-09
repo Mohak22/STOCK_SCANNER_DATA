@@ -1,0 +1,4 @@
+recommendation_date,strategy_name,stock_symbol,sector,industry,sector_rsi_14,rsi_9,rsi_14,previous_rsi_14,volume_ratio,ema_50,entry_close_price,nifty_50_price,sector_price
+2026-12-09,strategy_1,APLAPOLLO,COMMODITIES,Capital Goods,43.35,36.14,34.2,29.33,0.75,1939.91,1615.2,25963.35,94.66
+2026-12-09,strategy_1,TVVISION,WAVES,"Media, Entertainment & Publication",36.1,36.0,34.99,31.64,0.89,2.4,1.9,25963.35,91.38
+2026-12-09,strategy_1,SIGNPOST,WAVES,"Media, Entertainment & Publication",36.1,36.83,37.84,37.63,0.29,229.21,205.86,25963.35,91.38
