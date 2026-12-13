@@ -1,0 +1,44 @@
+{
+  "schema_version": 2,
+  "experiment_id": "EXP-AI-9041432692CB4A7C95C6931E31C766F9",
+  "name": "Do stocks that rise more than 5% in a single trading day and close within 1% of their day's high tend to generate positi",
+  "status": "SAVED",
+  "created_at": "2026-12-13T16:46:33.051485+05:30",
+  "updated_at": "2026-12-13T16:46:33.051485+05:30",
+  "locked_at": null,
+  "parent_experiment_id": null,
+  "lineage": {
+    "parent_experiment_id": null
+  },
+  "snapshot": {
+    "research_schema_version": "2",
+    "research_question": "Do stocks that rise more than 5% in a single trading day and close within 1% of their day's high tend to generate positive forward returns over the next 1, 3, and 5 trading days during January 2023?",
+    "hypothesis": "When entry conditions (return with period 1 > 5, and close >= high * 0.99) are met during January 2023, the mean forward return over horizons of 1, 3, and 5 trading days is significantly greater than zero.",
+    "reproducibility_hooks": {
+      "data_revision": "06e81e74d73390d7fd18c05933f48033d826d5da",
+      "universe_revision": "b1bed50217aa241961307869b94d009b33f1cc5f",
+      "engine_version": "1.0.0",
+      "run_timestamp": "2026-12-13T11:15:58.771538+00:00"
+    },
+    "universe_membership_basis": "current_snapshot",
+    "temporal_convention": {
+      "signal_observation": "signal_date",
+      "entry": "same signal_date close proxy",
+      "entry_price_basis": "CLOSE",
+      "t1_outcome": "next available symbol session CLOSE",
+      "t1_outcome_price_basis": "NEXT_SESSION_CLOSE",
+      "t1_outcome_type": "close_to_close_return",
+      "outcome": "N-th subsequent available symbol session CLOSE",
+      "outcome_price_basis": "CLOSE",
+      "horizon_anchor": "signal_date",
+      "stage_boundary_policy": "strict_signal_and_outcome_within_stage"
+    }
+  },
+  "reproducibility_hooks": {
+    "data_revision": "06e81e74d73390d7fd18c05933f48033d826d5da",
+    "universe_revision": "b1bed50217aa241961307869b94d009b33f1cc5f",
+    "engine_version": "1.0.0",
+    "run_timestamp": "2026-12-13T11:15:58.771538+00:00"
+  },
+  "tags": []
+}
