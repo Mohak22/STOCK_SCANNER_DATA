@@ -1,0 +1,8 @@
+recommendation_date,strategy_name,stock_symbol,sector,industry,sector_rsi_14,rsi_9,rsi_14,previous_rsi_14,volume_ratio,ema_50,entry_close_price,nifty_50_price,sector_price
+2026-12-14,strategy_1,TVVISION,WAVES,"Media, Entertainment & Publication",29.85,29.19,30.77,30.16,1.66,2.29,1.73,25931.5,91.83
+2026-12-14,strategy_1,APLAPOLLO,COMMODITIES,Capital Goods,40.26,36.08,33.84,32.8,0.19,1897.78,1605.9,25931.5,96.82
+2026-12-14,strategy_1,DEN,WAVES,"Media, Entertainment & Publication",29.85,31.54,35.72,31.01,1.56,25.13,23.94,25931.5,91.83
+2026-12-14,strategy_1,ENIL,WAVES,"Media, Entertainment & Publication",29.85,38.86,36.07,31.04,0.1,82.71,74.01,25931.5,91.83
+2026-12-14,strategy_1,PNC,WAVES,"Media, Entertainment & Publication",29.85,32.01,36.55,33.3,3.25,17.08,16.3,25931.5,91.83
+2026-12-14,strategy_1,NETWORK18,MEDIA,Media Entertainment & Publication,,30.82,36.86,36.33,1.27,25.21,23.67,25931.5,1652.65
+2026-12-14,strategy_1,CREATIVEYE,WAVES,"Media, Entertainment & Publication",29.85,35.06,39.4,36.26,1.19,5.93,5.64,25931.5,91.83
