@@ -1,0 +1,6 @@
+recommendation_date,strategy_name,stock_symbol,sector,industry,sector_rsi_14,rsi_9,rsi_14,previous_rsi_14,volume_ratio,ema_50,entry_close_price,nifty_50_price,sector_price
+2026-12-22,strategy_1,DNAMEDIA,WAVES,"Media, Entertainment & Publication",17.1,32.03,34.23,33.03,5.4,2.2,1.95,25431.9,87.24
+2026-12-22,strategy_1,DEN,WAVES,"Media, Entertainment & Publication",17.1,33.39,36.83,30.41,2.94,24.76,23.45,25431.9,87.24
+2026-12-22,strategy_1,TVTODAY,WAVES,"Media, Entertainment & Publication",17.1,33.62,36.86,32.24,0.92,101.14,95.9,25431.9,87.24
+2026-12-22,strategy_1,CUB,HOUSING,FINANCIAL SERVICES,34.54,36.73,37.85,36.0,2.32,218.91,195.41,25431.9,98.95
+2026-12-22,strategy_1,ONMOBILE,WAVES,"Media, Entertainment & Publication",17.1,38.94,39.28,33.85,1.31,50.94,47.66,25431.9,87.24
