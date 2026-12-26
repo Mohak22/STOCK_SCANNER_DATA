@@ -1,0 +1,343 @@
+{
+  "schema_version": 2,
+  "experiment_id": "EXP-AI-C06791A1855F4991B3419209620AC961",
+  "source_agent_run_id": "c06791a1-855f-4991-b341-9209620ac961",
+  "status": "SAVED",
+  "name": "Do stocks in the Nifty 500 universe that register a single-session return greater than 5% on January 1, 2022, exhibit co",
+  "notes": "Created by AI Research Assistant after explicit approval.",
+  "tags": [],
+  "created_at": "2026-12-26T13:42:17.685462+05:30",
+  "updated_at": "2026-12-26T13:42:17.685462+05:30",
+  "locked_at": null,
+  "parent_experiment_id": null,
+  "lineage": {
+    "parent_experiment_id": null
+  },
+  "snapshot": {
+    "research_schema_version": "2",
+    "research_question": "Do stocks in the Nifty 500 universe that register a single-session return greater than 5% on January 1, 2022, exhibit continuation or mean reversion over subsequent horizons?",
+    "hypothesis": "Stocks exhibiting a single-session return greater than 5% on January 1, 2022, will demonstrate positive continuation in forward returns over a 1 to 5 session horizon.",
+    "reproducibility_hooks": {
+      "data_revision": "c504b14a01f06e4afc33168089290f66ab29d58c",
+      "universe_revision": "dec7683fada15b9d7a5890729be3e17a6feeb50b",
+      "engine_version": "1.0.0",
+      "run_timestamp": "2026-12-26T08:11:19.939615+00:00"
+    },
+    "universe_membership_basis": "current_snapshot",
+    "temporal_convention": {
+      "signal_observation": "signal_date",
+      "entry": "same signal_date close proxy",
+      "entry_price_basis": "CLOSE",
+      "t1_outcome": "next available symbol session CLOSE",
+      "t1_outcome_price_basis": "NEXT_SESSION_CLOSE",
+      "t1_outcome_type": "close_to_close_return",
+      "outcome": "N-th subsequent available symbol session CLOSE",
+      "outcome_price_basis": "CLOSE",
+      "horizon_anchor": "signal_date",
+      "stage_boundary_policy": "strict_signal_and_outcome_within_stage"
+    }
+  },
+  "research_result": {
+    "research_config": {
+      "research_schema_version": "2",
+      "development_start": "2022-01-01",
+      "development_end": "2022-01-01",
+      "validation_start": null,
+      "validation_end": null,
+      "holdout_start": null,
+      "holdout_end": null,
+      "signal_timing": {
+        "observation": "signal_date_close",
+        "entry": "same_signal_date_close_proxy",
+        "price_basis": "CLOSE"
+      },
+      "outcome_definition": {
+        "anchor": "signal_date",
+        "price_basis": "CLOSE",
+        "horizons": [
+          1,
+          3,
+          5
+        ]
+      },
+      "universe": {
+        "type": "major_stocks",
+        "value": null,
+        "symbols": [],
+        "membership_basis": "current_snapshot"
+      },
+      "universe_membership_basis": "current_snapshot",
+      "features": [
+        {
+          "type": "return",
+          "parameters": {
+            "period": 1
+          }
+        }
+      ],
+      "entry_conditions": [
+        {
+          "left": {
+            "feature": "return",
+            "parameters": {
+              "period": 1
+            },
+            "value": null,
+            "multiplier": 1.0
+          },
+          "operator": ">",
+          "right": {
+            "feature": null,
+            "parameters": {},
+            "value": 5.0,
+            "multiplier": 1.0
+          }
+        }
+      ],
+      "evaluation_horizons": [
+        1,
+        3,
+        5
+      ],
+      "temporal_convention": {
+        "signal_observation": "signal_date",
+        "entry": "same signal_date close proxy",
+        "entry_price_basis": "CLOSE",
+        "t1_outcome": "next available symbol session CLOSE",
+        "t1_outcome_price_basis": "NEXT_SESSION_CLOSE",
+        "t1_outcome_type": "close_to_close_return",
+        "outcome": "N-th subsequent available symbol session CLOSE",
+        "outcome_price_basis": "CLOSE",
+        "horizon_anchor": "signal_date",
+        "stage_boundary_policy": "strict_signal_and_outcome_within_stage"
+      },
+      "feature_lookback_requirements": {
+        "return:1": 2,
+        "rsi:9": 10
+      },
+      "reproducibility_hooks": {
+        "data_revision": "c504b14a01f06e4afc33168089290f66ab29d58c",
+        "universe_revision": "dec7683fada15b9d7a5890729be3e17a6feeb50b",
+        "engine_version": "1.0.0",
+        "run_timestamp": "2026-12-26T08:11:19.939615+00:00"
+      },
+      "universe_membership_note": "Nifty 500 research uses the current Nifty 500 constituent snapshot to filter historical stock data. It does not reconstruct historical index membership. Historical results may therefore contain survivorship bias.",
+      "market_benchmark": {
+        "name": "NIFTY 50",
+        "file": "nifty_50.parquet"
+      },
+      "market_regime": {
+        "lookback": 20,
+        "bear_threshold": -5.0,
+        "bull_threshold": 5.0,
+        "definition": "20-trading-day trailing NIFTY 50 return at the signal date"
+      },
+      "research_question": "Do stocks in the Nifty 500 universe that register a single-session return greater than 5% on January 1, 2022, exhibit continuation or mean reversion over subsequent horizons?",
+      "hypothesis": "Stocks exhibiting a single-session return greater than 5% on January 1, 2022, will demonstrate positive continuation in forward returns over a 1 to 5 session horizon.",
+      "experiment_type": "threshold_sensitivity"
+    },
+    "development": {
+      "summary": {
+        "total_rows": 0,
+        "signal_count": 0,
+        "signal_rate": 0.0,
+        "stocks_with_signals": 0,
+        "signal_date_range": {
+          "start": null,
+          "end": null
+        }
+      },
+      "performance": {
+        "T+1": {
+          "observations": 0,
+          "average_return": null,
+          "median_return": null,
+          "positive_return_pct": null,
+          "negative_return_pct": null,
+          "best_return": null,
+          "worst_return": null,
+          "market_observations": 0,
+          "average_market_return": null,
+          "median_market_return": null,
+          "excess_observations": 0,
+          "average_excess_return": null,
+          "median_excess_return": null,
+          "outperformed_market_pct": null
+        },
+        "T+3": {
+          "observations": 0,
+          "average_return": null,
+          "median_return": null,
+          "positive_return_pct": null,
+          "negative_return_pct": null,
+          "best_return": null,
+          "worst_return": null,
+          "market_observations": 0,
+          "average_market_return": null,
+          "median_market_return": null,
+          "excess_observations": 0,
+          "average_excess_return": null,
+          "median_excess_return": null,
+          "outperformed_market_pct": null
+        },
+        "T+5": {
+          "observations": 0,
+          "average_return": null,
+          "median_return": null,
+          "positive_return_pct": null,
+          "negative_return_pct": null,
+          "best_return": null,
+          "worst_return": null,
+          "market_observations": 0,
+          "average_market_return": null,
+          "median_market_return": null,
+          "excess_observations": 0,
+          "average_excess_return": null,
+          "median_excess_return": null,
+          "outperformed_market_pct": null
+        }
+      },
+      "diagnostics": {
+        "sample_quality": {
+          "signal_count": 0,
+          "classification": "NONE"
+        },
+        "stock_coverage": {
+          "stocks_with_signals": 0,
+          "classification": "NONE"
+        },
+        "outcome_quality": {
+          "T+1": {
+            "valid_observations": 0,
+            "classification": "NONE"
+          },
+          "T+3": {
+            "valid_observations": 0,
+            "classification": "NONE"
+          },
+          "T+5": {
+            "valid_observations": 0,
+            "classification": "NONE"
+          }
+        }
+      },
+      "survivorship_sensitivity": {
+        "method": "For each horizon, rank symbols with valid signal outcomes by mean realized forward return; exclude the top ceil(10%) of symbols and recompute metrics.",
+        "interpretation": "Descriptive concentration stress test only. The ranking uses realized evaluation outcomes, so this is not an unbiased performance estimate and must not be used as a tradable rule.",
+        "top_fraction": 0.1,
+        "by_horizon": {}
+      },
+      "random_baseline": {
+        "method": "date_stratified_random_selection",
+        "metric": "NET_EXCESS_RETURN",
+        "permutations_requested": 999,
+        "random_seed": 20261014,
+        "interpretation": "Compares selected stocks with random eligible stocks on the same dates while preserving the number of eligible signals per date. P-values are nominal and do not fully correct for overlapping outcomes, serial dependence, or multiple testing.",
+        "by_horizon": {
+          "T+1": {
+            "status": "NO_SIGNALS",
+            "observations": 0,
+            "bonferroni_adjusted_p_value": null,
+            "bh_adjusted_p_value": null,
+            "significant_after_bonferroni": null,
+            "significant_after_bh": null,
+            "multiple_testing_family_size": 0
+          },
+          "T+3": {
+            "status": "NO_SIGNALS",
+            "observations": 0,
+            "bonferroni_adjusted_p_value": null,
+            "bh_adjusted_p_value": null,
+            "significant_after_bonferroni": null,
+            "significant_after_bh": null,
+            "multiple_testing_family_size": 0
+          },
+          "T+5": {
+            "status": "NO_SIGNALS",
+            "observations": 0,
+            "bonferroni_adjusted_p_value": null,
+            "bh_adjusted_p_value": null,
+            "significant_after_bonferroni": null,
+            "significant_after_bh": null,
+            "multiple_testing_family_size": 0
+          }
+        },
+        "multiple_testing": {
+          "method": "bonferroni_and_benjamini_hochberg",
+          "alpha": 0.05,
+          "hypothesis_count": 0,
+          "by_hypothesis": {},
+          "family_scope": "Valid horizon p-values within one research run and one evaluation stage.",
+          "limitations": [
+            "Does not correct for separate research runs or strategy variants tried over time.",
+            "Does not repair invalid p-values or correct for temporal dependence and overlapping outcomes.",
+            "Statistical significance does not establish future profitability."
+          ]
+        }
+      },
+      "analysis": {
+        "by_stock": {},
+        "by_feature": {},
+        "by_market_regime": {}
+      },
+      "warnings": [
+        "NO_SIGNALS",
+        "NO_STOCK_COVERAGE",
+        "NO_VALID_OUTCOMES_T1",
+        "NO_VALID_OUTCOMES_T3",
+        "NO_VALID_OUTCOMES_T5"
+      ],
+      "signals": [],
+      "cost_analysis": {
+        "model": "NSE equity delivery estimate",
+        "assumptions": {
+          "brokerage_rate": 0.0,
+          "stt_rate": 0.001,
+          "exchange_rate": 3.07e-05,
+          "sebi_rate": 1e-06,
+          "stamp_duty_rate": 0.00015,
+          "gst_rate": 0.18,
+          "slippage_bps_per_side": 5.0,
+          "exchange_rate_pct": 0.0030700000000000002,
+          "sebi_rate_description": "₹10 per crore per side, modelled proportionally",
+          "slippage_description": "Assumed adverse execution-price movement on each side; not estimated from historical bid-ask data."
+        },
+        "effective_buy_cost_pct": 0.1687406,
+        "effective_sell_cost_pct": 0.1537406,
+        "excluded_costs": [
+          "Per-scrip DP/depository charges",
+          "IPFT and minimum/rounded rupee charges",
+          "Broker-specific deviations from the assumed schedule"
+        ],
+        "by_horizon": {
+          "T+1": {
+            "observations": 0,
+            "average_gross_return_pct": null,
+            "average_net_return_pct": null,
+            "median_net_return_pct": null,
+            "positive_net_return_pct": null,
+            "average_estimated_cost_pct": null
+          },
+          "T+3": {
+            "observations": 0,
+            "average_gross_return_pct": null,
+            "average_net_return_pct": null,
+            "median_net_return_pct": null,
+            "positive_net_return_pct": null,
+            "average_estimated_cost_pct": null
+          },
+          "T+5": {
+            "observations": 0,
+            "average_gross_return_pct": null,
+            "average_net_return_pct": null,
+            "median_net_return_pct": null,
+            "positive_net_return_pct": null,
+            "average_estimated_cost_pct": null
+          }
+        }
+      }
+    },
+    "validation": null,
+    "final_holdout": null
+  }
+}
