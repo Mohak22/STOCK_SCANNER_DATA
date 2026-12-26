@@ -1,0 +1,44 @@
+{
+  "schema_version": 2,
+  "experiment_id": "EXP-AI-99668FBA250C4146BFFDB79A1A75BFDA",
+  "name": "Do stocks in the Nifty 500 universe that register a single-session return greater than 5% exhibit continuation or mean r",
+  "status": "SAVED",
+  "created_at": "2026-12-26T12:57:02.725680+05:30",
+  "updated_at": "2026-12-26T12:57:02.725680+05:30",
+  "locked_at": null,
+  "parent_experiment_id": null,
+  "lineage": {
+    "parent_experiment_id": null
+  },
+  "snapshot": {
+    "research_schema_version": "2",
+    "research_question": "Do stocks in the Nifty 500 universe that register a single-session return greater than 5% exhibit continuation or mean reversion over subsequent horizons?",
+    "hypothesis": "Stocks exhibiting a single-session return greater than 5% will demonstrate positive continuation in forward returns over a 1 to 5 session horizon.",
+    "reproducibility_hooks": {
+      "data_revision": "50a017d352c88186ea949404b0f9ac86b08139b9",
+      "universe_revision": "dec7683fada15b9d7a5890729be3e17a6feeb50b",
+      "engine_version": "1.0.0",
+      "run_timestamp": "2026-12-26T07:03:50.969481+00:00"
+    },
+    "universe_membership_basis": "current_snapshot",
+    "temporal_convention": {
+      "signal_observation": "signal_date",
+      "entry": "same signal_date close proxy",
+      "entry_price_basis": "CLOSE",
+      "t1_outcome": "next available symbol session CLOSE",
+      "t1_outcome_price_basis": "NEXT_SESSION_CLOSE",
+      "t1_outcome_type": "close_to_close_return",
+      "outcome": "N-th subsequent available symbol session CLOSE",
+      "outcome_price_basis": "CLOSE",
+      "horizon_anchor": "signal_date",
+      "stage_boundary_policy": "strict_signal_and_outcome_within_stage"
+    }
+  },
+  "reproducibility_hooks": {
+    "data_revision": "50a017d352c88186ea949404b0f9ac86b08139b9",
+    "universe_revision": "dec7683fada15b9d7a5890729be3e17a6feeb50b",
+    "engine_version": "1.0.0",
+    "run_timestamp": "2026-12-26T07:03:50.969481+00:00"
+  },
+  "tags": []
+}
