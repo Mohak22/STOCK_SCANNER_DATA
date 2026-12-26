@@ -1,0 +1,44 @@
+{
+  "schema_version": 2,
+  "experiment_id": "EXP-AI-C06791A1855F4991B3419209620AC961",
+  "name": "Do stocks in the Nifty 500 universe that register a single-session return greater than 5% on January 1, 2022, exhibit co",
+  "status": "SAVED",
+  "created_at": "2026-12-26T13:42:17.685462+05:30",
+  "updated_at": "2026-12-26T13:42:17.685462+05:30",
+  "locked_at": null,
+  "parent_experiment_id": null,
+  "lineage": {
+    "parent_experiment_id": null
+  },
+  "snapshot": {
+    "research_schema_version": "2",
+    "research_question": "Do stocks in the Nifty 500 universe that register a single-session return greater than 5% on January 1, 2022, exhibit continuation or mean reversion over subsequent horizons?",
+    "hypothesis": "Stocks exhibiting a single-session return greater than 5% on January 1, 2022, will demonstrate positive continuation in forward returns over a 1 to 5 session horizon.",
+    "reproducibility_hooks": {
+      "data_revision": "c504b14a01f06e4afc33168089290f66ab29d58c",
+      "universe_revision": "dec7683fada15b9d7a5890729be3e17a6feeb50b",
+      "engine_version": "1.0.0",
+      "run_timestamp": "2026-12-26T08:11:19.939615+00:00"
+    },
+    "universe_membership_basis": "current_snapshot",
+    "temporal_convention": {
+      "signal_observation": "signal_date",
+      "entry": "same signal_date close proxy",
+      "entry_price_basis": "CLOSE",
+      "t1_outcome": "next available symbol session CLOSE",
+      "t1_outcome_price_basis": "NEXT_SESSION_CLOSE",
+      "t1_outcome_type": "close_to_close_return",
+      "outcome": "N-th subsequent available symbol session CLOSE",
+      "outcome_price_basis": "CLOSE",
+      "horizon_anchor": "signal_date",
+      "stage_boundary_policy": "strict_signal_and_outcome_within_stage"
+    }
+  },
+  "reproducibility_hooks": {
+    "data_revision": "c504b14a01f06e4afc33168089290f66ab29d58c",
+    "universe_revision": "dec7683fada15b9d7a5890729be3e17a6feeb50b",
+    "engine_version": "1.0.0",
+    "run_timestamp": "2026-12-26T08:11:19.939615+00:00"
+  },
+  "tags": []
+}
